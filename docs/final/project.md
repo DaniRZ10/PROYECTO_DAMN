@@ -40,9 +40,9 @@ Documento único del proyecto. Reúne en un solo hilo todo lo trabajado en la fa
 
 ## 2. La solución
 
-**AIComp** vende ordenadores para ejecutar IA dentro de la propia empresa. Llegan con modelos abiertos ya instalados (Qwen, Gemma o Mistral, con licencias de uso comercial; Wevelsiep, 2026) y conectados a los documentos del cliente, con instalación, personalización y mantenimiento.
+**AIComp** vende equipos para ejecutar IA dentro de la propia empresa: cada equipo es un servidor de IA para la oficina, una sola máquina que usa toda la plantilla. Llegan con modelos abiertos ya instalados (Qwen, Gemma o Mistral, con licencias de uso comercial; Wevelsiep, 2026) y conectados a los documentos del cliente, con instalación, personalización y mantenimiento.
 
-**Lo que construimos nosotros es la plataforma web de AIComp:** una tienda online con un **configurador que recomienda el equipo según el sector y el caso de uso** (no según las piezas) y un **área de cliente** para seguir pedidos y servicios.
+**Lo que construimos nosotros es la plataforma web de AIComp:** una tienda online con un **configurador que recomienda el equipo según el número de usuarios y el uso** (no según las piezas) y un **área de cliente** para seguir pedidos y servicios.
 
 | ✅ Ventajas | ⚠️ Inconvenientes |
 | --- | --- |
@@ -72,7 +72,7 @@ Es una innovación de proceso, de modelo de negocio y de experiencia de usuario,
 
 | Estado | Módulos |
 | --- | --- |
-| **MVP** (8) | Páginas públicas por sector · Catálogo de equipos · **Configurador por sector y caso de uso** · Cuentas y acceso · Carrito, presupuesto y pedido · Servicios y cuota de mantenimiento · Área de cliente · Panel de administración |
+| **MVP** (8) | Páginas públicas por sector · Catálogo de equipos · **Configurador por uso** · Cuentas y acceso · Carrito, presupuesto y pedido · Servicios y cuota de mantenimiento · Área de cliente · Panel de administración |
 | **Simulados** (3) | Pago (presupuesto y transferencia que el administrador marca como pagada) · Avisos por correo (Mailpit) · Logística y plazos (plazo de entrega en lugar de stock) |
 | **Después del MVP** (4) | Demostración con documentos de ejemplo · Correo real · Varios idiomas · App móvil |
 
@@ -86,7 +86,9 @@ Es una innovación de proceso, de modelo de negocio y de experiencia de usuario,
 
 ### 4.3 El configurador
 
-Pregunta tres datos: **sector, número de usuarios y uso**. La API aplica reglas fijas sobre el catálogo, sin IA, y devuelve **el equipo más económico que cumple**, con una explicación de por qué se ha elegido, más la puesta en marcha y la cuota mensual de mantenimiento. El administrador ajusta el catálogo y las reglas sin tocar código.
+Pregunta dos datos: **número de usuarios y uso**. La API aplica reglas fijas sobre el catálogo, sin IA, y devuelve **el equipo más económico que cumple**, con una explicación de por qué se ha elegido, más la puesta en marcha y la cuota mensual de mantenimiento. El administrador ajusta el catálogo y las reglas sin tocar código.
+
+> **Decisión de diciembre de 2026:** el configurador deja de preguntar el sector. El equipo lo deciden los usuarios (el tamaño) y el uso (el tipo de modelo); el sector no cambia la máquina. La adaptación a cada profesión (modelo, asistentes preparados y cumplimiento) la hace el técnico en la puesta en marcha. Las páginas por sector se mantienen como puerta de entrada y pueden abrir el configurador con un uso sugerido.
 
 **Camino del cliente:** página de sector → configurador → presupuesto → carrito → pedido → área de cliente.
 
@@ -129,34 +131,40 @@ Cinco pantallas clave en baja fidelidad, hechas en [Figma](https://www.figma.com
 
 ![Configurador](../sprint-3/wireframes/02-configurator.png)
 
-![Resultado y presupuesto](../sprint-3/wireframes/03-quote.png)
+*Este wireframe es del Sprint 3 y aún muestra la pregunta de sector, que se eliminó en diciembre de 2026 (apartado 4.3).*
+
+![Resultado y presupuesto](img/quote.png)
 
 ## 6. Criterios de calidad
 
-Los 11 módulos del MVP se agrupan en **cinco épicas**, cada una con su Definition of Done e indicadores medibles: un número, un sí/no o una prueba ([anexo de calidad](../sprint-3/03-quality.md)).
+Los 11 módulos del MVP se agrupan en **ocho Epics por dominio**, cada una con su Definition of Done e indicadores medibles: un número, un sí/no o una prueba. Cada Epic incluye su propia parte del panel de administración, así que se puede enseñar entera al terminarla. Esta organización sustituye a la de cinco Epics del Sprint 3 ([anexo de calidad](../sprint-3/03-quality.md)), que se revisó en diciembre de 2026 porque varias Epics juntaban trabajos muy distintos y la de administración dependía de todas las demás.
 
-| Épica | Ejemplo de indicador |
-| --- | --- |
-| **E1 Escaparate por sector y catálogo** | De la página de sector al presupuesto en 4 pasos como máximo |
-| **E2 Configurador** | El 100 % de las combinaciones de sector y usuarios devuelve un equipo, y siempre el más económico que cumple |
-| **E3 Compra** | Sin sesión se crean 0 pedidos; los importes del presupuesto llegan al pedido sin variación |
-| **E4 Área de cliente** | Pedir un pedido ajeno devuelve 403 en el 100 % de los intentos |
-| **E5 Administración** | Cambiar el catálogo o una regla sin desplegar código: sí/no |
+| Epic | Qué incluye | Ejemplo de indicador |
+| --- | --- | --- |
+| **E0 Base técnica** | Estructura del repo, entorno local, *seeders*, despliegue, correo de desarrollo y diseño común | Cualquiera del equipo lo arranca en local con el README, y cada fusión en `main` se despliega: sí/no |
+| **E1 Cuentas y acceso** | Registro de empresa, inicio y cierre de sesión, recuperar contraseña, los 3 roles y sus permisos | Cada rol recibe 403 fuera de lo suyo en el 100 % de las pruebas |
+| **E2 Contenido público** | Portada, páginas por sector, "cómo funciona", contacto y páginas legales | Cada sector tiene su página, y las legales están enlazadas en todas |
+| **E3 Catálogo** | Listado y ficha con plazo de entrega; alta, edición y baja desde el panel | Un equipo dado de alta en el panel aparece en la tienda sin tocar código: sí/no |
+| **E4 Configurador** | Cuestionario, reglas en la API, recomendación explicada y edición de reglas desde el panel | El 100 % de las combinaciones devuelve un equipo, y siempre el más económico que cumple |
+| **E5 Presupuesto y carrito** | Guardar el presupuesto, pasarlo al carrito, puesta en marcha y cuota | Los importes del presupuesto llegan al carrito sin variación |
+| **E6 Pedido, pago y avisos** | Confirmar el pedido, pago simulado, correos, estados y logística desde el panel | Sin sesión se crean 0 pedidos, y cada cambio de estado queda registrado |
+| **E7 Área de cliente** | Presupuestos, pedidos con su estado y servicios contratados | Pedir un pedido ajeno devuelve 403 en el 100 % de los intentos |
 
-Toda épica cumple además una Definition of Done general: desplegada, sin errores en el flujo principal, usable desde 360 px, permisos probados con los tres roles, Lighthouse de 90 o más en rendimiento y accesibilidad (Chrome for Developers, 2019), reproducible en local y documentada.
+Toda Epic cumple además una Definition of Done general: desplegada, sin errores en el flujo principal, usable desde 360 px, permisos probados con los tres roles, Lighthouse de 90 o más en rendimiento y accesibilidad (Chrome for Developers, 2019), reproducible en local y documentada.
 
 ## 7. Recursos humanos
 
-Los cuatro miembros del equipo somos los **socios** que dirigen AIComp y **no cobramos**. El trabajo lo hacen profesionales contratados o externos:
+Los cuatro miembros del equipo somos los **socios** que dirigen AIComp y **no cobramos**. El trabajo lo hacen personas contratadas; la gestoría y la asesoría son externas:
 
 | Para… | Puesto | Tipo | Sueldo bruto de referencia |
 | --- | --- | --- | --- |
-| **Construir la web** (enero a mayo de 2027) | Desarrollador/a frontend y desarrollador/a backend | Contratados | 24.000 € al año (JobRise Team, 2026) |
-| | Diseñador/a UI/UX | Externo | 20 €/h, 80 h (UI/UX Jobs Board, s. f.) |
+| **Construir la web** (enero a mayo de 2027) | Desarrollador/a frontend y desarrollador/a backend | Contratados, temporales | 24.000 € al año (JobRise Team, 2026) |
 | **Operar AIComp** (desde junio de 2027) | Técnico/a de sistemas e IA | Contratado | 23.000 € al año (Navalon Pascual, 2026) |
-| | Comercial y atención al cliente | Contratado | 23.000 € al año (calculadornomina.es, 2026) |
+| | Segundo técnico/a de sistemas e IA, desde 2029 | Contratado | 23.000 € al año (Navalon Pascual, 2026) |
 | | Desarrollador/a web de mantenimiento | Contratado, media jornada | 12.000 € al año |
-| | Gestoría, protección de datos y prevención de riesgos | Externos | Cuotas mensuales y anuales |
+| | Gestoría, asesoría legal, protección de datos y prevención de riesgos | Externos | Cuotas mensuales y anuales |
+
+No hay comercial: vende la web, con marketing digital, y el técnico hace las demostraciones.
 
 **Dirección:** Sergio Montes, Product Owner y asesor; Dani, Scrum Master; Álvaro, Manuel Jesús y Neira, equipo de desarrollo.
 
@@ -170,52 +178,41 @@ Los cuatro miembros del equipo somos los **socios** que dirigen AIComp y **no co
 | Entorno local | XAMPP con `pdo_pgsql` y PostgreSQL local |
 | Dominio | `aicomp.es` |
 | Pagos y correo | Simulados: transferencia marcada a mano y Mailpit |
-| Herramientas | VS Code, Git, GitHub con su tablero, Figma y Claude Pro |
+| Herramientas | VS Code, Git, GitHub con su tablero y Figma |
 | Local | Nave de 150 m² en Sevilla con oficina y taller de montaje, desde mayo de 2027 |
-| Equipos | Portátiles y monitores del personal, un NVIDIA DGX Spark y un mini PC de entrada para demostraciones, NAS para copias |
+| Equipos | Portátiles y monitores del personal, un NVIDIA DGX Spark para demostraciones y un NAS para copias |
 
 ## 9. Presupuesto
 
-Primer año de AIComp, de enero a diciembre de 2027, mes a mes y sin IVA. La versión completa, con supuestos, calendario y fuentes, está en la **[hoja de cálculo del presupuesto](../budget/aicomp-budget.xlsx)**.
+Los tres primeros años de AIComp, de 2027 a 2029, sin IVA y antes de impuestos. En el año 1 se construye la web (enero a mayo) y se vende de junio a diciembre. Los supuestos, el detalle de gastos y las fuentes están en la **[hoja de cálculo del presupuesto](../budget/aicomp-budget.xlsx)**.
 
-| Partida | Total |
-| --- | --- |
-| Personal contratado | 71.528,38 € |
-| Instalaciones (local, suministros, seguros y mobiliario) | 15.275,21 € |
-| Equipamiento | 13.201,40 € |
-| Marketing y lanzamiento | 7.288,00 € |
-| Servicios profesionales externos | 5.413,00 € |
-| Software y servicios en la nube | 1.341,15 € |
-| Material fungible | 940,00 € |
-| Constitución de la SL y marca | 623,88 € |
-| **Subtotal** | **115.611,02 €** |
-| Contingencias (12 %) | 13.873,32 € |
-| **TOTAL** | **129.484,34 €** |
+| | Año 1 (2027) | Año 2 (2028) | Año 3 (2029) |
+| --- | ---: | ---: | ---: |
+| Clientes nuevos | 15 | 32 | 45 |
+| Ingresos (equipo, puesta en marcha y mantenimiento) | 147.750 € | 341.200 € | 510.900 € |
+| Compra de los equipos vendidos | −108.000 € | −230.400 € | −324.000 € |
+| Gastos e inversión, con un 10 % de contingencias | −99.680 € | −76.321 € | −111.518 € |
+| **Resultado** | **−59.930 €** | **+34.479 €** | **+75.382 €** |
+| Acumulado | −59.930 € | −25.451 € | +49.931 € |
 
-| Fase | Importe con contingencias |
-| --- | --- |
-| Inversión inicial | 21.855,74 € |
-| Construcción de la web (enero a mayo) | 37.272,47 € |
-| Operación (junio a diciembre) | 70.356,14 €, unos 10.051 € al mes |
-
-El personal supone el 55 % del total. La fianza del local (1.600 €) va aparte porque se recupera, y los equipos que se venden a los clientes no entran: se compran bajo pedido y son coste de venta.
+El primer año se pierde dinero porque se construye la web y solo se vende siete meses. Desde el segundo hay beneficio, y en el tercero se recupera todo lo invertido. El personal es el mayor gasto. Los equipos se compran bajo pedido en cada venta, por eso van en su propia fila.
 
 ## 10. Viabilidad
 
 | Ámbito | Riesgo principal | Respuesta |
 | --- | --- | --- |
 | **Técnico** | Instalar y mantener modelos exige ingeniería de IA; la web, aprender React y Laravel | Procesos por sector y un técnico de IA contratado; web con alcance acotado |
-| **Económico** | Margen del hardware bajo y volátil; unos 60.700 € que financiar antes de vender | Montaje bajo pedido, sin stock; el margen sale de los servicios; capital de los socios y préstamo |
+| **Económico** | Margen del hardware bajo y volátil; unos 60.000 € que financiar por la pérdida del primer año | Montaje bajo pedido, sin stock; el margen sale de los servicios; capital de los socios y préstamo |
 | **Legal** | RGPD, AI Act y licencias de modelos | Contrato de encargado del tratamiento; solo modelos Apache 2.0 o MIT (Wevelsiep, 2026) |
 | **Operativo** | Plazos de memoria y GPU; soporte presencial que no escala | Plazo de entrega en lugar de stock; soporte remoto en toda España |
 | **Mercado** | Grandes como PcComponentes entran con más recursos | Especialización por sector y relación de mantenimiento |
 
 **En cifras** (estimación propia con el presupuesto):
 
-- **Antes de vender** hay que financiar unos **60.700 €**: la inversión inicial, la construcción de la web y la fianza. Una combinación posible es unos 20.000 € de los socios y un préstamo de 40.000 € de la línea Jóvenes Emprendedores de ENISA, que presta de 25.000 a 75.000 € si la empresa aporta fondos propios de al menos la mitad (González, 2025).
-- **Cada cliente deja unos 3.500 € el primer año:** unos 800 € del equipo, 1.500 € de la puesta en marcha y 1.200 € de mantenimiento.
-- **Operar cuesta unos 108.000 € al año**, así que el punto de equilibrio está en unos **31 clientes al año**, 2,6 al mes. Desde el segundo año, con las renovaciones del mantenimiento, bastan unos **20**.
-- El escenario de mercado del pitch, unos 32 equipos al año, queda justo en ese punto: **AIComp es viable, con poco colchón el primer año**, y el mantenimiento recurrente es la pieza clave.
+- Hay que financiar unos **60.000 €**, la pérdida del primer año. Una combinación posible es unos 20.000 € de los socios y un préstamo de 40.000 € de la línea Jóvenes Emprendedores de ENISA, que presta de 25.000 a 75.000 € si la empresa aporta fondos propios de al menos la mitad (González, 2025).
+- **Cada cliente nuevo deja unos 2.300 €** (800 € del equipo y 1.500 € de la puesta en marcha), más **1.200 € al año de mantenimiento**. El año en que entra paga de media medio año de cuota, porque los clientes entran repartidos a lo largo del año.
+- **En el año 2 bastan unos 21 clientes nuevos para cubrir gastos:** los gastos son unos 76.300 €, los 15 clientes del primer año pagan 18.000 € de cuota y cada cliente nuevo deja unos 2.900 €.
+- El escenario de mercado del pitch, unos 32 equipos al año, está por encima de ese equilibrio: **AIComp es viable, pierde el primer año y recupera la inversión en el tercero**. El mantenimiento recurrente es la pieza clave.
 
 **Si los componentes siguen subiendo** (la DDR5 costaba en julio de 2026 un 448 % más que un año antes; Equipo Editorial blog COOLMOD, 2026): modelos más pequeños y cuantizados, gamas más baratas y, en último caso, solo servicios sobre el equipo del cliente. **Si cambia la IA:** más peso de la puesta en marcha y del mantenimiento, el mismo servicio sobre una nube europea y un catálogo de modelos que no dependa de un solo fabricante.
 
@@ -230,6 +227,21 @@ El personal supone el 55 % del total. La fianza del local (1.600 €) va aparte 
 ## 12. Retrospectiva
 
 Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/board/zJ6QtuY68k8u57T5E9LlMJ/AIComp-%E2%80%93-Retrospectiva-Sailboat?node-id=0-1). Los cuatro destacan como principal viento el flujo de trabajo (ramas, revisión previa y PR), y la roca más clara es que toda la revisión depende de una sola persona. Informe completo en [retrospective.md](retrospective.md).
+
+## 13. Plan de desarrollo
+
+La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de dos semanas**, del 7 de enero al 7 de abril de 2027, con revisión del Product Owner al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
+
+| Sprint | Fechas | Qué entra |
+| --- | --- | --- |
+| 1 | 7–20 de enero | E0 Base técnica; E1 registro e inicio de sesión; diagrama de casos de uso general y E-R |
+| 2 | 21 de enero–3 de febrero | E1 roles y permisos; E3 Catálogo; E2 portada, sectores y páginas legales |
+| 3 | 4–17 de febrero | E4 Configurador |
+| 4 | 18 de febrero–3 de marzo | E5 Presupuesto y carrito; E6 confirmar el pedido y pago simulado |
+| 5 | 4–17 de marzo | E6 estados del pedido desde el panel; E7 Área de cliente |
+| 6 | 18 de marzo–7 de abril (incluye Semana Santa) | Historias deseables, pruebas, Lighthouse, documentación y presentación |
+
+Las historias se priorizan con MoSCoW. Las **imprescindibles** (sprints 1–5) cubren el recorrido completo: entrar, configurar, presupuestar, pedir y seguir el pedido. Las **deseables** van al Sprint 6: recuperar la contraseña, "cómo funciona" y contacto, la edición de reglas desde el panel, los avisos por correo, la logística y plazos simulados y los servicios contratados en el área de cliente. Si vamos con retraso, se caen las deseables, no la fecha. La velocidad real se mide al cerrar el Sprint 1 y se recoloca el resto.
 
 ---
 
@@ -250,7 +262,6 @@ Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/
 
 - AIHARD. (s. f.). *Consultoría de IA para empresas en Barcelona*. Recuperado el 10 de noviembre de 2026, de https://www.aihard.es/es/servicios
 - Andrés, R. (2026, 13 de octubre). *PcComponentes ha encontrado una forma de exprimir el auge de la IA sin necesidad de apostarlo todo al hardware*. Xataka. https://www.xataka.com/robotica-e-ia/uno-mayores-distribuidores-hardware-espana-ha-tenido-idea-para-seguir-creciendo-convertirse-dell
-- calculadornomina.es. (2026, enero). *Sueldo de Comercial / vendedor/a en España 2026: bruto y neto*. https://calculadornomina.es/salarios/sueldo-comercial-espana-2026/
 - Chrome for Developers. (2019, 19 de septiembre). *Lighthouse performance scoring*. https://developer.chrome.com/docs/lighthouse/performance/performance-scoring
 - Cloudian. (2026, 3 de marzo). *Enterprise survey finds 93% are repatriating AI workloads or evaluating a move away from public cloud* [Nota de prensa]. https://cloudian.com/press/enterprise-repatriating-ai-workloads/
 - eesel AI. (2026, 7 de mayo). *Copilot pricing 2026: Business, Enterprise plans compared*. https://www.eesel.ai/blog/copilot-pricing
@@ -262,7 +273,6 @@ Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/
 - Laravel. (s. f.). *Plans and pricing*. Laravel Cloud. Recuperado el 12 de noviembre de 2026, de https://laravel.com/cloud/docs/pricing
 - Navalon Pascual, E. (2026, 17 de febrero). *¿Cuánto gana un Técnico en Sistemas Microinformáticos 2026?* ILERNA. https://www.ilerna.es/blog/salario-sistemas-microinformaticos-redes
 - Supabase. (s. f.). *Pricing & fees*. Recuperado el 19 de noviembre de 2026, de https://supabase.com/pricing
-- UI/UX Jobs Board. (s. f.). *UI/UX designer salary in Spain 2026*. Recuperado el 12 de noviembre de 2026, de https://uiuxjobsboard.com/salary/ui-ux-designer/spain
 - Wevelsiep, T. (2026, 12 de octubre). *Open LLM licences for commercial use: Apache 2.0, MIT, Llama, Qwen, Mistral*. WZ-IT. https://wz-it.com/en/knowledge/ki/open-llm-licenses-commercial-use/
 
 El resto de referencias, en cada anexo y en la hoja Fuentes del presupuesto.
