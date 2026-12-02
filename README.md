@@ -17,9 +17,8 @@ What we build in this project is **the AIComp web platform**: the online store, 
 | Deliverable | Document (in Spanish) |
 | --- | --- |
 | **Final presentation (PDF)** | [docs/final/presentation.pdf](docs/final/presentation.pdf) |
-| **Final presentation v2 (PDF), reorganised after the class review** | [docs/final/presentation-v2.pdf](docs/final/presentation-v2.pdf) |
 | **Consolidated project documentation** | [docs/final/project.md](docs/final/project.md) |
-| **First-year budget (spreadsheet)** | [docs/budget/aicomp-budget.xlsx](docs/budget/aicomp-budget.xlsx) |
+| **Three-year budget (spreadsheet)** | [docs/budget/aicomp-budget.xlsx](docs/budget/aicomp-budget.xlsx) |
 | **Retrospective report** | [docs/final/retrospective.md](docs/final/retrospective.md) |
 | Task 1 – Initial sector exploration (investor pitch, part 1) | [pitch.md](pitch.md) |
 | Sprint 1 – Presentation (revised after the Sprint Review) | [docs/sprint-1/presentation.md](docs/sprint-1/presentation.md) |
