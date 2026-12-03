@@ -166,7 +166,7 @@ Los cuatro miembros del equipo somos los **socios** que dirigen AIComp y **no co
 
 No hay comercial: vende la web, con marketing digital, y el técnico hace las demostraciones.
 
-**Dirección:** Sergio Montes, Product Owner y asesor; Dani, Scrum Master; Álvaro, Manuel Jesús y Neira, equipo de desarrollo.
+**Dirección:** Dani, Product Owner; Sergio Montes, Scrum Master y asesor; Álvaro, Manuel Jesús y Neira, equipo de desarrollo.
 
 ## 8. Recursos materiales
 
@@ -218,10 +218,10 @@ El primer año se pierde dinero porque se construye la web y solo se vende siete
 
 ## 11. Cómo trabajamos
 
-- **Scrum con Kanban:** tres sprints de una semana con roles fijos, revisiones con el Product Owner y una retrospectiva.
+- **Scrum con Kanban:** tres sprints de una semana con roles fijos, revisiones con el profesor y una retrospectiva.
 - **Tablero:** [AIComp – Board](https://github.com/users/DaniRZ10/projects/1) en GitHub Projects, con las columnas Backlog, To Do (sprint), In Progress, Blocked, Review y Done. Cada tarea es una issue escrita como historia de usuario, con un único responsable, y las tarjetas avanzan solas al abrir y fusionar su PR.
 - **Gitflow:** ramas `main`, `develop` y `feature/<issue>-<nombre>`; nada se sube directamente a `main` ni a `develop`.
-- **Revisión en dos pasos:** cada persona manda su diff al Scrum Master antes del push; con su OK abre la PR con la plantilla rellena, y solo el Scrum Master la aprueba y la fusiona.
+- **Revisión en dos pasos:** cada persona manda su diff a Dani, Product Owner y responsable del repositorio, antes del push; con su OK abre la PR con la plantilla rellena, y solo él la aprueba y la fusiona.
 - **Commits** en inglés con Conventional Commits, contenido en español y fuentes en APA 7.
 
 ## 12. Retrospectiva
@@ -230,18 +230,18 @@ Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/
 
 ## 13. Plan de desarrollo
 
-La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de dos semanas**, del 7 de enero al 7 de abril de 2027, con revisión del Product Owner al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
+La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de una semana**, de lunes a domingo, del 11 de enero al 21 de febrero de 2027, con revisión del profesor al cierre de cada uno. El 21 de febrero tienen que estar los requisitos mínimos. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
 
 | Sprint | Fechas | Qué entra |
 | --- | --- | --- |
-| 1 | 7–20 de enero | E0 Base técnica; E1 registro e inicio de sesión; diagrama de casos de uso general y E-R |
-| 2 | 21 de enero–3 de febrero | E1 roles y permisos; E3 Catálogo; E2 portada, sectores y páginas legales |
-| 3 | 4–17 de febrero | E4 Configurador |
-| 4 | 18 de febrero–3 de marzo | E5 Presupuesto y carrito; E6 confirmar el pedido y pago simulado |
-| 5 | 4–17 de marzo | E6 estados del pedido desde el panel; E7 Área de cliente |
-| 6 | 18 de marzo–7 de abril (incluye Semana Santa) | Historias deseables, pruebas, Lighthouse, documentación y presentación |
+| 1 | 11–17 de enero | E0 Base técnica; E1 registro e inicio de sesión; diagrama de casos de uso general y E-R |
+| 2 | 18–24 de enero | E1 roles y permisos; E3 Catálogo |
+| 3 | 25–31 de enero | E4 Configurador |
+| 4 | 1–7 de febrero | E5 Presupuesto y carrito; E2 portada, sectores y páginas legales |
+| 5 | 8–14 de febrero | E6 confirmar el pedido, pago simulado y estados del pedido desde el panel |
+| 6 | 15–21 de febrero | E7 Área de cliente; pruebas y cierre de los requisitos mínimos |
 
-Las historias se priorizan con MoSCoW. Las **imprescindibles** (sprints 1–5) cubren el recorrido completo: entrar, configurar, presupuestar, pedir y seguir el pedido. Las **deseables** van al Sprint 6: recuperar la contraseña, "cómo funciona" y contacto, la edición de reglas desde el panel, los avisos por correo, la logística y plazos simulados y los servicios contratados en el área de cliente. Si vamos con retraso, se caen las deseables, no la fecha. La velocidad real se mide al cerrar el Sprint 1 y se recoloca el resto.
+Las historias se priorizan con MoSCoW. Los **requisitos mínimos** (sprints 1–6) cubren el recorrido completo: entrar, configurar, presupuestar, pedir y seguir el pedido. Las **deseables** van después del 21 de febrero, junto con las pruebas finales, Lighthouse, la documentación y la presentación: recuperar la contraseña, "cómo funciona" y contacto, la edición de reglas desde el panel, los avisos por correo, la logística y plazos simulados y los servicios contratados en el área de cliente. Si vamos con retraso, se caen las deseables, no la fecha. La velocidad real se mide al cerrar el Sprint 1 y se recoloca el resto.
 
 ---
 
@@ -253,7 +253,7 @@ Las historias se priorizan con MoSCoW. Las **imprescindibles** (sprints 1–5) c
 | Módulos, recursos humanos y recursos materiales | [01-modules.md](../sprint-2/01-modules.md) · [02-human-resources.md](../sprint-2/02-human-resources.md) · [03-material-resources.md](../sprint-2/03-material-resources.md) |
 | Presupuesto | [aicomp-budget.xlsx](../budget/aicomp-budget.xlsx) |
 | Diseño y calidad | [01-architecture.md](../sprint-3/01-architecture.md) · [02-wireframes.md](../sprint-3/02-wireframes.md) · [03-quality.md](../sprint-3/03-quality.md) |
-| Revisiones con el Product Owner | [Acta 1](../sprint-1/review-minutes.md) · [Acta 2](../sprint-2/review-minutes.md) |
+| Revisiones con el profesor | [Acta 1](../sprint-1/review-minutes.md) · [Acta 2](../sprint-2/review-minutes.md) |
 | Retrospectiva | [retrospective.md](retrospective.md) |
 | Presentación final | [presentation.pdf](presentation.pdf) |
 | Análisis del sector (Tarea 1) | [pitch.md](../../pitch.md) |

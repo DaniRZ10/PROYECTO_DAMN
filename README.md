@@ -41,8 +41,8 @@ What we build in this project is **the AIComp web platform**: the online store, 
 
 | Name | Role |
 | --- | --- |
-| Sergio Montes | Product Owner (instructor) |
-| Daniel Ríos Zea | Scrum Master |
+| Daniel Ríos Zea | Product Owner |
+| Sergio Montes | Scrum Master (instructor) |
 | Álvaro Morón López | Developer |
 | Manuel Jesús Jiménez Romero | Developer |
 | José Ramón Neira Vega | Developer |
@@ -55,7 +55,7 @@ The binding team contract is available directly at [Contrato_Equipo_Proyecto_DAM
 ## Methodology
 
 The project follows a hybrid Scrum and Kanban methodology:
-- One-week sprints with fixed team roles, confirmed by the Product Owner.
+- One-week sprints with fixed team roles, confirmed by the instructor.
 - Kanban task board hosted on GitHub Projects: [AIComp – Board](https://github.com/users/DaniRZ10/projects/1). Columns: Backlog, To Do (sprint), In Progress, Blocked, Review, Done.
 - Tasks are written as user stories, one issue per task with a single assignee.
 
@@ -78,7 +78,7 @@ The project uses the Gitflow workflow model:
 - Direct commits to `main` or `develop` are strictly prohibited.
 - All changes must be merged via Pull Requests.
 - Commit messages must be written in English following the Conventional Commits specification.
-- Every change is pre-reviewed by the Scrum Master as a diff before pushing, and only the Scrum Master approves and merges PRs. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full flow.
+- Every change is pre-reviewed by the Product Owner and repository owner (Dani) as a diff before pushing, and only he approves and merges PRs. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full flow.
 
 ## Planned Repository Structure
 

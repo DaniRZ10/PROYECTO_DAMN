@@ -4,20 +4,20 @@
 | --- | --- |
 | Sprint | 2 – Estructuración y planificación |
 | Fecha de la revisión | 17 de noviembre de 2026 |
-| Asistentes | Sergio Montes (Product Owner), Daniel Ríos Zea (Scrum Master), Álvaro Morón López, Manuel Jesús Jiménez Romero y José Ramón Neira Vega |
+| Asistentes | Sergio Montes (profesor, Scrum Master), Daniel Ríos Zea (Product Owner), Álvaro Morón López, Manuel Jesús Jiménez Romero y José Ramón Neira Vega |
 | Entregable revisado | [Presentación del Sprint 2](presentation.md), entregada en `main` (PR #40) |
-| Redacta | Daniel Ríos Zea (Scrum Master) |
+| Redacta | Daniel Ríos Zea (Product Owner) |
 
-## 1. Feedback del Product Owner
+## 1. Feedback del profesor
 
-| # | Punto | Qué pide el PO | Acción acordada | Responsable | Issue |
+| # | Punto | Qué pide el profesor | Acción acordada | Responsable | Issue |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Punto 5 de la presentación: presupuesto | El presupuesto no es válido tal y como está. Lo quiere en una hoja de cálculo (Excel) aparte, más realista, porque tiene pocas partidas: no considera instalaciones ni los sueldos de las personas que cubren determinadas tareas. Debe ser más formal y profesional, y cercano a la realidad de nuestro producto | Rehacer el presupuesto como hoja de cálculo del primer año de AIComp, mes a mes: construcción de la plataforma (enero a mayo de 2027) y operación (junio a diciembre). Incluye personal, servicios externos, constitución, instalaciones, equipamiento, software, marketing, material fungible y contingencias | Álvaro | #53 |
 | 2 | Coherencia de las cifras | Consecuencia del punto 1: las cifras nuevas cambian la inversión inicial y el coste de operar | Adaptar la viabilidad y la presentación final a los totales del nuevo presupuesto | Dani | #45 |
 
 El resto de bloques del Sprint 2 (módulos, recursos humanos y recursos materiales) no recibe correcciones.
 
-## 2. Indicaciones del PO para el Sprint 3
+## 2. Indicaciones del profesor para el Sprint 3
 
 - La entrega final es un único PDF, hecho con Gamma, que reúne todo lo realizado y lo requerido hasta ahora.
 - El trabajo se ha organizado en sprints, pero la presentación final lo muestra como un conjunto, sin dividirlo por sprints.

@@ -1,6 +1,6 @@
 ## 1. Módulos de la plataforma y su integración
 
-Este bloque fija **qué partes tiene la plataforma web de AIComp, cuáles entran en el MVP y cómo encajan entre sí**, para que el equipo y el Product Owner compartan el mismo alcance antes de empezar a programar. El diseño (diagramas, esquemas, prototipos y wireframes) queda aplazado al Sprint 3 por indicación del Product Owner, así que la integración se explica en texto y tablas.
+Este bloque fija **qué partes tiene la plataforma web de AIComp, cuáles entran en el MVP y cómo encajan entre sí**, para que el equipo y el profesor compartan el mismo alcance antes de empezar a programar. El diseño (diagramas, esquemas, prototipos y wireframes) queda aplazado al Sprint 3 por indicación del profesor, así que la integración se explica en texto y tablas.
 
 ### 1.1 Módulos
 
@@ -33,7 +33,7 @@ Cada módulo se clasifica en uno de estos tres estados:
 #### Ajustes sobre el MVP propuesto, y por qué
 
 - **Se añaden dos módulos propios** que en la propuesta estaban implícitos: *Cuentas y acceso* (sin acceso no existen ni el área de cliente ni el panel de administración) y *Páginas públicas y contenido por sector* (el diferencial por sector no se ve en ninguna parte si no hay páginas que lo expliquen). Separarlos permite estimar sus horas en el presupuesto (#32).
-- **Se separan del módulo de pedido** *Pago*, *Avisos por correo* y *Logística y plazos*, porque entran en el MVP pero **simulados**. Conviene que figuren así para que el PO no espere integraciones reales.
+- **Se separan del módulo de pedido** *Pago*, *Avisos por correo* y *Logística y plazos*, porque entran en el MVP pero **simulados**. Conviene que figuren así para que el profesor no espere integraciones reales.
 - **El resto del MVP propuesto en la actualización v2.3 se mantiene sin cambios.**
 
 ### 1.2 Roles de usuario
@@ -119,4 +119,4 @@ Con el MVP se recorre entero el camino del cliente —página de sector, configu
 
 ---
 
-**Pendiente de validar con el PO en la revisión del 12/11:** la lista de sectores del configurador, que el configurador no lleve IA dentro (son reglas) y que en el MVP haya un solo usuario por empresa cliente.
+**Pendiente de validar con el profesor en la revisión del 12/11:** la lista de sectores del configurador, que el configurador no lleve IA dentro (son reglas) y que en el MVP haya un solo usuario por empresa cliente.

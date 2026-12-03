@@ -8,7 +8,7 @@ Cada indicador es **un número, un sí/no o una prueba**. Ninguno depende de una
 
 Lo que cumple **toda** épica antes de darse por terminada. Se suma a la Definition of Done por issue del contrato del equipo, no la sustituye.
 
-1. **Issues cerradas en regla.** Todas las issues de la épica cumplen sus criterios de aceptación y su PR ha sido aprobada y fusionada en `develop` por el Scrum Master, con la tarjeta en Done.
+1. **Issues cerradas en regla.** Todas las issues de la épica cumplen sus criterios de aceptación y su PR ha sido aprobada y fusionada en `develop` por el Product Owner, con la tarjeta en Done.
 2. **Desplegada y funcionando** en los entornos del proyecto: frontend en Cloudflare Pages, API en Laravel Cloud y datos en PostgreSQL (Supabase).
 3. **Flujo completo sin errores.** El camino principal de la épica se recorre de principio a fin sin errores en la consola del navegador ni respuestas 5xx de la API.
 4. **Usable de 360 px a escritorio**, sin desbordamiento horizontal.
