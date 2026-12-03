@@ -230,18 +230,18 @@ Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/
 
 ## 13. Plan de desarrollo
 
-La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de dos semanas**, del 7 de enero al 7 de abril de 2027, con revisión del profesor al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
+La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de una semana**, de lunes a domingo, del 11 de enero al 21 de febrero de 2027, con revisión del profesor al cierre de cada uno. El 21 de febrero tienen que estar los requisitos mínimos. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
 
 | Sprint | Fechas | Qué entra |
 | --- | --- | --- |
-| 1 | 7–20 de enero | E0 Base técnica; E1 registro e inicio de sesión; diagrama de casos de uso general y E-R |
-| 2 | 21 de enero–3 de febrero | E1 roles y permisos; E3 Catálogo; E2 portada, sectores y páginas legales |
-| 3 | 4–17 de febrero | E4 Configurador |
-| 4 | 18 de febrero–3 de marzo | E5 Presupuesto y carrito; E6 confirmar el pedido y pago simulado |
-| 5 | 4–17 de marzo | E6 estados del pedido desde el panel; E7 Área de cliente |
-| 6 | 18 de marzo–7 de abril (incluye Semana Santa) | Historias deseables, pruebas, Lighthouse, documentación y presentación |
+| 1 | 11–17 de enero | E0 Base técnica; E1 registro e inicio de sesión; diagrama de casos de uso general y E-R |
+| 2 | 18–24 de enero | E1 roles y permisos; E3 Catálogo |
+| 3 | 25–31 de enero | E4 Configurador |
+| 4 | 1–7 de febrero | E5 Presupuesto y carrito; E2 portada, sectores y páginas legales |
+| 5 | 8–14 de febrero | E6 confirmar el pedido, pago simulado y estados del pedido desde el panel |
+| 6 | 15–21 de febrero | E7 Área de cliente; pruebas y cierre de los requisitos mínimos |
 
-Las historias se priorizan con MoSCoW. Las **imprescindibles** (sprints 1–5) cubren el recorrido completo: entrar, configurar, presupuestar, pedir y seguir el pedido. Las **deseables** van al Sprint 6: recuperar la contraseña, "cómo funciona" y contacto, la edición de reglas desde el panel, los avisos por correo, la logística y plazos simulados y los servicios contratados en el área de cliente. Si vamos con retraso, se caen las deseables, no la fecha. La velocidad real se mide al cerrar el Sprint 1 y se recoloca el resto.
+Las historias se priorizan con MoSCoW. Los **requisitos mínimos** (sprints 1–6) cubren el recorrido completo: entrar, configurar, presupuestar, pedir y seguir el pedido. Las **deseables** van después del 21 de febrero, junto con las pruebas finales, Lighthouse, la documentación y la presentación: recuperar la contraseña, "cómo funciona" y contacto, la edición de reglas desde el panel, los avisos por correo, la logística y plazos simulados y los servicios contratados en el área de cliente. Si vamos con retraso, se caen las deseables, no la fecha. La velocidad real se mide al cerrar el Sprint 1 y se recoloca el resto.
 
 ---
 
