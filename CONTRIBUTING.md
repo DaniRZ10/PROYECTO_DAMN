@@ -1,6 +1,6 @@
 # Contributing to Proyecto_DAMN
 
-This repository follows a strict review flow: **nothing reaches `develop` or `main` without the Scrum Master's approval** (Dani, @DaniRZ10).
+This repository follows a strict review flow: **nothing reaches `develop` or `main` without the approval of the Product Owner and repository owner** (Dani, @DaniRZ10).
 
 ## Branches
 

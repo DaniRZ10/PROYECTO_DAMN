@@ -166,7 +166,7 @@ Los cuatro miembros del equipo somos los **socios** que dirigen AIComp y **no co
 
 No hay comercial: vende la web, con marketing digital, y el técnico hace las demostraciones.
 
-**Dirección:** Sergio Montes, Product Owner y asesor; Dani, Scrum Master; Álvaro, Manuel Jesús y Neira, equipo de desarrollo.
+**Dirección:** Dani, Product Owner; Sergio Montes, Scrum Master y asesor; Álvaro, Manuel Jesús y Neira, equipo de desarrollo.
 
 ## 8. Recursos materiales
 
@@ -218,10 +218,10 @@ El primer año se pierde dinero porque se construye la web y solo se vende siete
 
 ## 11. Cómo trabajamos
 
-- **Scrum con Kanban:** tres sprints de una semana con roles fijos, revisiones con el Product Owner y una retrospectiva.
+- **Scrum con Kanban:** tres sprints de una semana con roles fijos, revisiones con el profesor y una retrospectiva.
 - **Tablero:** [AIComp – Board](https://github.com/users/DaniRZ10/projects/1) en GitHub Projects, con las columnas Backlog, To Do (sprint), In Progress, Blocked, Review y Done. Cada tarea es una issue escrita como historia de usuario, con un único responsable, y las tarjetas avanzan solas al abrir y fusionar su PR.
 - **Gitflow:** ramas `main`, `develop` y `feature/<issue>-<nombre>`; nada se sube directamente a `main` ni a `develop`.
-- **Revisión en dos pasos:** cada persona manda su diff al Scrum Master antes del push; con su OK abre la PR con la plantilla rellena, y solo el Scrum Master la aprueba y la fusiona.
+- **Revisión en dos pasos:** cada persona manda su diff a Dani, Product Owner y responsable del repositorio, antes del push; con su OK abre la PR con la plantilla rellena, y solo él la aprueba y la fusiona.
 - **Commits** en inglés con Conventional Commits, contenido en español y fuentes en APA 7.
 
 ## 12. Retrospectiva
@@ -230,7 +230,7 @@ Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/
 
 ## 13. Plan de desarrollo
 
-La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de dos semanas**, del 7 de enero al 7 de abril de 2027, con revisión del Product Owner al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
+La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El desarrollo se hace en **seis sprints de dos semanas**, del 7 de enero al 7 de abril de 2027, con revisión del profesor al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
 
 | Sprint | Fechas | Qué entra |
 | --- | --- | --- |
@@ -253,7 +253,7 @@ Las historias se priorizan con MoSCoW. Las **imprescindibles** (sprints 1–5) c
 | Módulos, recursos humanos y recursos materiales | [01-modules.md](../sprint-2/01-modules.md) · [02-human-resources.md](../sprint-2/02-human-resources.md) · [03-material-resources.md](../sprint-2/03-material-resources.md) |
 | Presupuesto | [aicomp-budget.xlsx](../budget/aicomp-budget.xlsx) |
 | Diseño y calidad | [01-architecture.md](../sprint-3/01-architecture.md) · [02-wireframes.md](../sprint-3/02-wireframes.md) · [03-quality.md](../sprint-3/03-quality.md) |
-| Revisiones con el Product Owner | [Acta 1](../sprint-1/review-minutes.md) · [Acta 2](../sprint-2/review-minutes.md) |
+| Revisiones con el profesor | [Acta 1](../sprint-1/review-minutes.md) · [Acta 2](../sprint-2/review-minutes.md) |
 | Retrospectiva | [retrospective.md](retrospective.md) |
 | Presentación final | [presentation.pdf](presentation.pdf) |
 | Análisis del sector (Tarea 1) | [pitch.md](../../pitch.md) |
