@@ -13,7 +13,7 @@ Tablero del sprint: [AIComp – Board](https://github.com/users/DaniRZ10/project
 | 4 | [Recursos materiales](#4-recursos-materiales) |
 | 5 | [Presupuesto](#5-presupuesto) |
 
-El diseño (diagramas, esquemas, prototipos y wireframes) queda aplazado al Sprint 3 por indicación del Product Owner.
+El diseño (diagramas, esquemas, prototipos y wireframes) queda aplazado al Sprint 3 por indicación del profesor.
 
 ---
 
@@ -21,7 +21,7 @@ El diseño (diagramas, esquemas, prototipos y wireframes) queda aplazado al Spri
 
 Qué cambió tras la Sprint Review del 3 de noviembre ([acta](../sprint-1/review-minutes.md)):
 
-| Feedback del PO | Qué hicimos | Dónde |
+| Feedback del profesor | Qué hicimos | Dónde |
 | --- | --- | --- |
 | La viabilidad debe ser de toda la empresa, con soluciones y alternativas | Viabilidad por ámbitos, con cifras estimadas y escenarios si suben los componentes o cambia la IA | [Viabilidad](../sprint-1/04-feasibility.md) |
 | La innovación debe centrarse en la diferenciación real | Cuatro diferenciales combinados: soluciones por sector, un resultado en lugar de un equipo, modelos siempre al día y recomendación independiente. El contenido anterior pasó a la solución | [Innovación](../sprint-1/03-innovation.md) |
@@ -54,7 +54,7 @@ Qué cambió tras la Sprint Review del 3 de noviembre ([acta](../sprint-1/review
 
 ## 3. Recursos humanos
 
-**Dirección:** los cuatro socios, con los roles de Scrum fijos (Dani, Scrum Master; el profesor, Product Owner y asesor).
+**Dirección:** los cuatro socios, con los roles de Scrum fijos (Dani, Product Owner; el profesor, Scrum Master y asesor).
 
 | Puesto | Qué hace | Tipo | Coste de referencia |
 | --- | --- | --- | --- |
