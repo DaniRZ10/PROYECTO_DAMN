@@ -6,8 +6,8 @@ Los cuatro miembros del equipo DAMN somos los **socios** que promueven y dirigen
 
 | Persona | Rol Scrum | Responsabilidad |
 | --- | --- | --- |
-| Sergio Montes (profesor) | Product Owner | Prioriza y valida cada incremento en la Sprint Review; asesora al equipo |
-| Daniel Ríos Zea (Dani) | Scrum Master · socio | Dirige el proceso, el repositorio y el tablero; revisa y fusiona las PR; recursos materiales |
+| Sergio Montes (profesor) | Scrum Master | Guía el método, revisa cada incremento en la Sprint Review y asesora al equipo |
+| Daniel Ríos Zea (Dani) | Product Owner · socio | Prioriza el backlog y dirige el repositorio y el tablero; revisa y fusiona las PR; recursos materiales |
 | Álvaro Morón López | Equipo Scrum · socio | Presupuesto y control de costes |
 | Manuel Jesús Jiménez Romero | Equipo Scrum · socio | Módulos y alcance del MVP |
 | José Ramón Neira Vega (Neira) | Equipo Scrum · socio | Recursos humanos: puestos y perfiles necesarios |
@@ -30,7 +30,7 @@ Los sueldos son brutos anuales, sin cotizaciones de la empresa. La dedicación e
 
 ### 2.3 Recursos externos
 
-- **Profesor (Sergio Montes):** Product Owner y asesor del proyecto.
+- **Profesor (Sergio Montes):** Scrum Master y asesor del proyecto.
 - **Proveedores de servicios:** Supabase (base de datos), Laravel Cloud (API) y Cloudflare Pages (frontend). Planes y precios en `03-material-resources.md`.
 
 ### Referencias

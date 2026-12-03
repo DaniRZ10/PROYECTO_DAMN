@@ -96,7 +96,7 @@ Viabilidad de la plataforma que construimos nosotros: tienda online, configurado
 
 **Limitaciones**
 
-- **Tiempo:** sprints de una semana y pocas horas por persona, compaginadas con el resto de módulos. Propuesta de núcleo del MVP, pendiente de validar con el PO: catálogo, configurador, área de cliente, carrito, pedido y panel de administración básico.
+- **Tiempo:** sprints de una semana y pocas horas por persona, compaginadas con el resto de módulos. Propuesta de núcleo del MVP, pendiente de validar con el profesor: catálogo, configurador, área de cliente, carrito, pedido y panel de administración básico.
 - **Qué se simula y qué queda fuera: pendiente de debatir en el Sprint 2.** Propuesta inicial: simular pagos, stock (o mostrar plazo de entrega, ya que los equipos se montan a medida), envíos y catálogo; dejar fuera el montaje físico, la instalación real de modelos de IA, la integración con mayoristas, la facturación legal, la app móvil y los varios idiomas.
 - **También pendiente:** cómo se venden los servicios (instalación, personalización y mantenimiento), los roles de usuario y el alcance del configurador.
 

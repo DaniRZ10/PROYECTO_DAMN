@@ -344,10 +344,10 @@ AIComp mantiene la misma estructura que el equipo del proyecto:
 
 ```mermaid
 flowchart TD
-    PO["Product Owner<br/>Sergio Montes<br/>visión y prioridades; valida cada entrega"]
-    SM["Scrum Master<br/>Daniel Ríos Zea<br/>coordinación, repositorio, revisión de cada entrega"]
-    PO --> SM
-    SM --> DEV["Equipo de desarrollo"]
+    SM["Scrum Master<br/>Sergio Montes (profesor)<br/>guía el método; revisa cada sprint"]
+    PO["Product Owner<br/>Daniel Ríos Zea<br/>visión y prioridades; repositorio y revisión de cada entrega"]
+    SM -.-> PO
+    PO --> DEV["Equipo de desarrollo"]
     DEV --> A["Álvaro Morón López"]
     DEV --> M["Manuel Jesús Jiménez Romero"]
     DEV --> N["José Ramón Neira Vega"]

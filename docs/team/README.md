@@ -10,21 +10,21 @@ The signed PDF file is the binding version of the team contract. This README ser
 
 ## Roles and Responsibilities
 
-### Product Owner (Sergio Montes)
-- Defines and prioritises the Product Backlog.
-- Approves the project idea and scope.
-- Validates each sprint increment at the Sprint Review.
-- Resolves scope questions and decisions without team consensus.
+### Scrum Master (Sergio Montes, instructor)
+- Guides the team in applying Scrum and makes sure the method is followed.
+- Facilitates the Sprint Review and the Retrospective.
+- Helps remove blockers the team cannot solve on its own.
+- Mediates in conflicts and approves changes to the contract.
 
-### Scrum Master (Daniel Ríos Zea)
-- Facilitates ceremonies.
-- Keeps the board and backlog up to date.
-- Removes blockers and escalates them to the PO.
-- Main contact with the PO.
-- Reviews and merges Pull Requests into `develop`.
+### Product Owner (Daniel Ríos Zea)
+- Defines and prioritises the Product Backlog: Epics, user stories and tasks.
+- Describes the tasks precisely and sets their Definition of Done.
+- Approves the scope and accepts each sprint increment before the Sprint Review.
+- Resolves scope questions and decisions without team consensus.
+- Prepares the Sprint Planning, moderates the Daily and keeps the board up to date.
+- Reviews and merges Pull Requests into `develop`, as the repository owner.
 - Administers the repository (permissions, branch protection, releases, CHANGELOG).
-- Writes or supervises meeting minutes.
-- Ensures the contract is followed.
+- Writes the meeting minutes and ensures the contract is followed.
 - Contributes to development when sprint planning allows.
 
 ### Developers (Álvaro Morón López, Manuel Jesús Jiménez Romero, José Ramón Neira Vega)
@@ -45,7 +45,7 @@ Technical areas are assigned at each Sprint Planning; every member works on fron
 | --- | --- | --- |
 | Sprint Planning | Start of sprint | Sprint goal and committed tasks |
 | Daily | Every working day (asynchronous, WhatsApp) | Done / next / blockers |
-| Sprint Review | End of sprint with the PO | Validated increment and feedback |
+| Sprint Review | End of sprint with the instructor | Validated increment and feedback |
 | Retrospective | After the Review (Sailboat format) | At least one improvement action |
 
 ## Kanban Board
@@ -85,14 +85,14 @@ Technical areas are assigned at each Sprint Planning; every member works on fron
 
 Escalation process:
 1. Direct conversation.
-2. Scrum Master mediation.
+2. Product Owner mediation.
 3. Discussion at the Retrospective or an extraordinary meeting.
-4. Escalation to the PO.
+4. Escalation to the Scrum Master (instructor).
 
 Graduated consequences for non-compliance:
-1. Private warning.
+1. Private warning from the Product Owner.
 2. Discussion at the Retrospective with possible task reassignment and impact on peer evaluation.
-3. Formal report to the PO.
+3. Formal report to the Scrum Master (instructor).
 
 ## Data Protection
 
