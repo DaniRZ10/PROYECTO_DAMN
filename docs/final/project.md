@@ -230,14 +230,12 @@ Retrospectiva Sailboat de toda la fase, hecha en [FigJam](https://www.figma.com/
 
 ## 13. Plan de desarrollo
 
-La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El calendario lo fija el profesor en la especificación del proyecto (curso 2026/2027):
+La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. Las fechas clave del curso 2026/2027:
 
 | Hito | Fecha |
 | --- | --- |
-| Arranque del Sprint 1 | 14 de diciembre de 2026 |
-| Vacaciones de Navidad | 24 de diciembre–10 de enero |
-| Vuelta: Sprint 2 | 11 de enero de 2027 |
-| **Entrega del MVP** | **19 de febrero** |
+| Arranque del desarrollo: Sprint 1 | 11 de enero de 2027 |
+| Fin del Sprint 6 y de los requisitos mínimos (MVP) | 21 de febrero |
 | Presentaciones del MVP | 22 de febrero |
 | Revisiones del MVP | 23–25 de febrero |
 | Arranque post-MVP | 1 de marzo |
@@ -245,17 +243,16 @@ La fase de planificación (octubre a diciembre de 2026) es el **Sprint 0**. El c
 | Memoria final | 7 de mayo |
 | Defensa | 14 de mayo |
 
-Hasta el MVP trabajamos en **siete sprints de una semana**, con revisión del profesor al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
+Hasta el MVP trabajamos en **seis sprints de una semana**, de lunes a domingo, con revisión del profesor al cierre de cada uno. Desde ahora se trabaja con una rama por funcionalidad nueva, no por issue.
 
 | Sprint | Fechas | Qué entra |
 | --- | --- | --- |
-| 1 | 14–23 de diciembre | E0 base técnica (estructura, API, frontend, base de datos y guía de estilo); diagrama de casos de uso general y E-R |
-| 2 | 11–17 de enero | E1 registro, inicio y cierre de sesión, roles y rutas protegidas |
-| 3 | 18–24 de enero | E3 Catálogo, con su gestión desde el panel y la API externa |
-| 4 | 25–31 de enero | E4 Configurador |
-| 5 | 1–7 de febrero | E5 Presupuesto y carrito; E2 portada y pie legal con cookies |
-| 6 | 8–14 de febrero | E6 confirmar el pedido, pago simulado y estados del pedido desde el panel |
-| 7 | 15–19 de febrero | E7 Área de cliente; auditoría de accesibilidad y responsive; entrega del MVP |
+| 1 | 11–17 de enero | E0 base técnica (estructura, API, frontend, base de datos y guía de estilo); diagrama de casos de uso general y E-R |
+| 2 | 18–24 de enero | E1 registro, inicio y cierre de sesión, roles y rutas protegidas |
+| 3 | 25–31 de enero | E3 Catálogo, con su gestión desde el panel y la API externa |
+| 4 | 1–7 de febrero | E4 Configurador; E2 portada y pie legal con cookies |
+| 5 | 8–14 de febrero | E5 Presupuesto y carrito; E6 confirmar el pedido y pago simulado |
+| 6 | 15–21 de febrero | E6 estados del pedido desde el panel; E7 Área de cliente; auditoría de accesibilidad y responsive; entrega del MVP |
 
 El **MVP** cubre lo que se evalúa en la entrega de febrero: cliente (React), servidor (API REST propia en Laravel, base de datos y una API externa) e interfaces (responsive, accesible y con guía de estilo). Es el recorrido completo: entrar, configurar, presupuestar, pedir y seguir el pedido. De **marzo a mayo** van el despliegue, las historias deseables y la memoria: recuperar la contraseña, páginas por sector, "cómo funciona" y contacto, la edición de reglas desde el panel, los avisos por correo, la logística simulada y los servicios contratados en el área de cliente. Si vamos con retraso, lo deseable pasa a marzo y la fecha no se mueve. La velocidad real se mide al cerrar el Sprint 1 y se recoloca el resto.
 
